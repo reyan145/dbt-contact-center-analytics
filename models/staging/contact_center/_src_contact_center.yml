@@ -1,6 +1,6 @@
 sources:
   - name: contact_center
-    database: dbt-saas-analytics
+    database: "{{ target.database }}"
     schema: contact_center_data
     tables:
       - name: calls
